@@ -1,0 +1,29 @@
+# Personal thesis documents
+*.docx
+*.pptx
+*.~lock.*
+thesisscancopies/
+thesisscancopies.zip
+farooq*.pdf
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Pipeline outputs (regenerated)
+pipeline_results/
+evaluator_results/
+dlnid_results_*/
+lssvm_fast_results/
+comparison_results/
+generated_packets/
+*.h5
+*.pkl
+main_pipeline.log
+pipeline_results_*.json
+
+# OS
+.DS_Store
